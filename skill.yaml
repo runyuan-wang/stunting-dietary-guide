@@ -3,7 +3,7 @@ skill_name: 营养学 | 儿童青少年成长迟缓食养助手 (Childhood Stunt
 version: 1.0.0
 description: 营养学 Skill — 基于《儿童青少年生长迟缓食养指南（2023年版）》的AI科普对话助手。含13个KPK知识点、5地区15套食谱、7类食物交换表、9个食养方、7种中医证型。
 author: 王润圆（中国注册营养师，昆明医科大学营养与食品卫生学硕士）
-license: MIT
+license: LicenseRef-MITNC-1.0
 
 source:
   title: 儿童青少年生长迟缓食养指南（2023年版）
